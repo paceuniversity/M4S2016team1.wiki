@@ -13,8 +13,9 @@ Etudiants en études secondaire
 * Système d'alertes pour les examens. 
 
 ## 4. Solution unicity : 
-Utilisation d'une application dans le milieu de la scolarité.
-Ce sont les étudiants eux même qui vont animé la plate-forme pour leur groupe de travail.
+* Utilisation d'une application dans le milieu de la scolarité.
+* Ceux sont les étudiants eux même qui vont animé la plate-forme pour leur groupe de travail.
+* Application ludique c'est-à-dire que les étudiants pourront apprendre en s'amusant.
 
 ## 5. Technologies :
 L'application sera développé sous la plate-forme Android avec la version 4.4 avec l'API 25.
