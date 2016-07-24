@@ -11,6 +11,10 @@ Etudiants en études secondaire
 * Différents thèmes scolaire traités : offrant un niveau d'évolution uniforme de la classe ;
 * Séances de révisons : offrent l'opportunité aux étudiants de s'exprimer ;
 * Système d'alertes pour les examens. 
+* Révisions thématique
+* Conseils méthodologiques et de Fiches
+* Quiz
+* Astuces
 
 ## 4. Solution unicity : 
 * Utilisation d'une application dans le milieu de la scolarité.
