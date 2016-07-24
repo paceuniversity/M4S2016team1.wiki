@@ -1,5 +1,5 @@
 # Idea Proposal & Research
-
+Application collaborative pour les étudiants.
 ## 1. Problems we want to solve : 
 Gap de comprehension des étudiants suivant le même cours.
 
@@ -7,9 +7,14 @@ Gap de comprehension des étudiants suivant le même cours.
 Etudiants en études secondaire
 
 ## 3. Major features of the solution : 
-Compréhension plus facile en échngeant avec ses camarades de classe. Entre étudiant on s'exprime dans le même language. Avoir un niveau uniforme d'évolution dans une classe.  
+* plate-forme d'échange sur  les  cours secondaires : compréhension plus facile ;
+* Différents thèmes scolaire traités : offrant un niveau d'évolution uniforme de la classe ;
+* Séances de révisons : offrent l'opportunité aux étudiants de s'exprimer ;
+* Système d'alertes pour les examens. 
 
 ## 4. Solution unicity : 
 Utilisation d'une application dans le milieu de la scolarité.
+Ce sont les étudiants eux même qui vont animé la plate-forme pour leur groupe de travail.
 
 ## 5. Technologies :
+L'application sera développé sous la plate-forme Android avec la version 4.4 avec l'API 25.
