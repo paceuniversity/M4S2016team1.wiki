@@ -17,11 +17,11 @@ Etudiants en études secondaire
 * Astuces
 
 Il existe des applications de cette catégorie mais la plupart mettent visent les étudiant qui font le Bac. Il s'agit de :
-1. DigiSchool : la plus complète
-2. Annabac : pour les Bac ES et S
-3. Mobibac : de la Première à la Terminale
-4. Objectif Bac : QCM et mini-cours
-5. Mention Bac : réviser en s’amusant
+* DigiSchool : la plus complète
+* Annabac : pour les Bac ES et S
+* Mobibac : de la Première à la Terminale
+* Objectif Bac : QCM et mini-cours
+* Mention Bac : réviser en s’amusant
 
 ## 4. Solution unicity : 
 * Utilisation d'une application dans le milieu de la scolarité.
