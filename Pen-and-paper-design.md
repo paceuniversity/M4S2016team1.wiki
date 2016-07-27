@@ -1,7 +1,7 @@
 # Ecran d'accueil :
 Proposition 1 :
 [https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Accueil-1.JPG](1)
-
+![Fonctionnalités app](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Accueil-1.JPG)
 Proposition 2 :
 [https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Accueil-2.JPG](2)
 
