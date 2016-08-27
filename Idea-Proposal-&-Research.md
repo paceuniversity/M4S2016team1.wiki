@@ -2,6 +2,10 @@
 Application collaborative pour les étudiants.
 ## 1. Problems we want to solve : 
 Gap de comprehension des étudiants suivant le même cours.
+Résultats du Bac 2016 du Sénégal :
+Le Sénégal doit son taux de réussite aux résultats au bac obtenus généralement par la série littéraire de l’enseignement public. Cette filière affiche chaque année de plus en plus d’élèves inscrits, autour de 65%, car beaucoup perçoivent la série comme étant facile.
+Néanmoins, ces dernières années, le taux de réussite au Sénégal est jugé scandaleux. En 2009, il ne dépassait même pas les 10% et l’année d’avant, quelque 25% seuls avait réussi à décrocher le baccalauréat du premier coup. Les parents d’élèves sénégalais blâment les correcteurs qui ne feraient pas leur travail et seraient, faute d’effectif suffisant pour un nombre conséquent de copies, enclins à bâcler grossièrement les corrections.
+Les résultats du bac 2016 du Sénégal seraient ils différent ? Vous pouvez désormais le savoir sur notre site dès qu’ils seront disponibles. 
 
 ## 2. Users We are targeting : 
 Etudiants en études secondaire
