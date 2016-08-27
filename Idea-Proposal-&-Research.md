@@ -38,5 +38,5 @@ Il existe des applications de cette catégorie mais la plupart mettent visent le
 L'application sera développé sous la plate-forme Android avec la version 4.4 avec l'API 25.
 
 ## Webographie :
-
+http://www.resultats-en-ligne.com/Senegal/bac/
 http://senegaldirect.com/%E2%80%8Bbac-taux-de-reussite-de-366-legere-hausse-rapport-a-2014-2015/
