@@ -40,3 +40,9 @@ L'application sera développé sous la plate-forme Android avec la version 4.4 a
 ## Webographie :
 http://www.resultats-en-ligne.com/Senegal/bac/
 http://senegaldirect.com/%E2%80%8Bbac-taux-de-reussite-de-366-legere-hausse-rapport-a-2014-2015/
+http://www.toutpourlebac.com
+http://www.vogella.com/tutorials/AndroidSQLite/article.html
+http://www.tutorialspoint.com/android/android_sqlite_database.htm
+https://www.youtube.com/watch?v=SXlidHy-Tb8
+https://www.simplifiedcoding.net/firebase-android-tutorial-writing-firebase-data/
+https://www.youtube.com/watch?v=bBPWwaQC3wU
