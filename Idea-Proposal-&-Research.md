@@ -9,7 +9,8 @@ Néanmoins, ces dernières années, le taux de réussite au Sénégal est jugé 
 Le baccalauréat 2016 a enregistré une légère hausse par rapport à l’année dernière avec un taux de réussite de 36,6%, selon «Le Témoin». Un taux bien meilleur que ceux des années précédentes, de 31,3% en 2014 et 31,3% en 2015. 
 
 ## 2. Users We are targeting : 
-Etudiants en études secondaire
+Etudiants en études secondaire.
+![Users](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/reviz_users_2.png)
 
 ## 3. Major features of the solution : 
 * plate-forme d'échange sur  les  cours secondaires : compréhension plus facile ;
