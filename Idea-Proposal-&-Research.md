@@ -25,11 +25,7 @@ Etudiants en études secondaire.
 ![Fonctionnalités app](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/Fonctionnalit%C3%A9s%20de%20l'application.png)
 
 Il existe des applications de cette catégorie mais la plupart mettent visent les étudiant qui font le Bac. Il s'agit de :
-* DigiSchool : la plus complète
-* Annabac : pour les Bac ES et S
-* Mobibac : de la Première à la Terminale
-* Objectif Bac : QCM et mini-cours
-* Mention Bac : réviser en s’amusant
+![solutions](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/solutions.jpg)
 
 ## 4. Solution unicity : 
 * Utilisation d'une application dans le milieu de la scolarité.
