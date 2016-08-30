@@ -38,6 +38,7 @@ Il existe des applications de cette catégorie mais la plupart mettent visent le
 
 ## 5. Technologies :
 L'application sera développé sous la plate-forme Android avec la version 4.4 avec l'API 25.
+![technologies](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/tech.jpg)
 
 ## Webographie :
 http://www.resultats-en-ligne.com/Senegal/bac/
