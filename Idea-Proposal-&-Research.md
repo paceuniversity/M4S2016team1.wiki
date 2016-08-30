@@ -35,6 +35,7 @@ Il existe des applications de cette catégorie mais la plupart mettent visent le
 * Utilisation d'une application dans le milieu de la scolarité.
 * Ceux sont les étudiants eux même qui vont animé la plate-forme pour leur groupe de travail.
 * Application ludique c'est-à-dire que les étudiants pourront apprendre en s'amusant.
+![ecrans1-2](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/ecran1-2.png)
 
 ## 5. Technologies :
 L'application sera développé sous la plate-forme Android avec la version 4.4 avec l'API 25.
