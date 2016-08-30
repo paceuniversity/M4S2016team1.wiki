@@ -20,7 +20,7 @@ Etudiants en études secondaire
 * Quiz
 * Astuces
 
-![Fonctionnalités app](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Fonctionnalit%C3%A9s%20de%20l'application.png)
+![Fonctionnalités app](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/Fonctionnalit%C3%A9s%20de%20l'application.png)
 
 Il existe des applications de cette catégorie mais la plupart mettent visent les étudiant qui font le Bac. Il s'agit de :
 * DigiSchool : la plus complète
