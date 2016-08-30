@@ -15,3 +15,5 @@ Welcome to the M4S2016team1 wiki!
 ![Mobile(4)Senegal](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/Image1.jpg)
 
 Nous tenons à remercier Mobile(4)Senegal de nous avoir initié au développement d'application mobiles Android avec une formation de qualité qui nous a permis d'avoir de nouvelles méthodes de travail ainsi que la maîtrise de l'utilisation des outils de travail à distance.
+
+M4S2016team1 août 2016
