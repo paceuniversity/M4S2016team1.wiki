@@ -36,10 +36,10 @@ Il existe des applications de cette catégorie mais la plupart mettent visent le
 * Ceux sont les étudiants eux même qui vont animé la plate-forme pour leur groupe de travail.
 * Application ludique c'est-à-dire que les étudiants pourront apprendre en s'amusant.
 
-# 4.1 Ecrans menu principal et thématiques
+### 4.1 Ecrans menu principal et thématiques
 ![ecrans1-2](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/ecran1-2.png)
 
-# 4.2 Ecrans menu français et consulter oral français
+### 4.2 Ecrans menu français et consulter oral français
 ![ecran3-4](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/ecran3-4.png)
 
 ## 5. Technologies :
