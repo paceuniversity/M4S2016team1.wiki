@@ -10,3 +10,6 @@ Welcome to the M4S2016team1 wiki!
 [Consulter la vidéo de l'application](http://bit.ly/REViZ)
 
 [Télécharger le projet](https://github.com/paceuniversity/M4S2016team1/tree/master/Final%20Prototype%20REViZ/M4S2016team1Reviz)
+
+## Remerciements
+Nous tenons à remercier Mobile(4)Senegal de nous avoir initié au développement d'application mobiles Android avec une formation de qualité qui nous a permis d'avoir de nouvelles méthodes de travail la maîtrise de l'utilisation des outils de travail à distance.
