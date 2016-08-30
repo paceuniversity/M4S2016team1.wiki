@@ -1,3 +1,4 @@
+![Logo](https://raw.githubusercontent.com/paceuniversity/M4S2016team1/master/Illustrations%20REViZ/ic_launcher.png)
 # Idea Proposal & Research
 Application collaborative pour les étudiants.
 ## 1. Problems we want to solve : 
